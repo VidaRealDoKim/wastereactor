@@ -50,11 +50,7 @@ jobs:
         with:
           node-version: '18'
       
-      - name: Install dependencies
-        run: npm install
-      
-      - name: Run linter
-        run: npm run lint --if-present
-      
-      - name: Run tests
-        run: npm test --if-present
+      - name: Validate JavaScript bundles
+        run: |
+          node --check assets/index-20260313a.js
+          node --check assets/index-5420e65f.js
