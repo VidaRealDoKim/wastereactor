@@ -1,6 +1,6 @@
 # Política de Privacidade - Waste Reactor
 
-**Última atualização:** 15 de janeiro de 2026
+**Última atualização:** 22 de dezembro de 2026
 
 ## 1. Introdução
 
@@ -16,11 +16,7 @@ Quando você visita nosso site, coletamos automaticamente:
 - **Endereço IP**: Para análise de tráfego e segurança
 - **User Agent**: Informações do navegador e sistema operacional
 
-### 2.2 Informações Fornecidas Voluntariamente
-
-Se você preencher formulários de contato:
-- Nome e email
-- Mensagem e dados de consulta
+Atualmente, o site não oferece formulário para envio de dados. Se você entrar em contato pelo endereço indicado na seção 11, poderemos tratar as informações enviadas para responder à sua solicitação.
 
 ## 3. Como Usamos suas Informações
 
@@ -76,7 +72,6 @@ Implementamos medidas de segurança robustas:
 - **Cookies de sessão**: Deletados ao fechar o navegador
 - **Cookies persistentes**: Máximo 1 ano
 - **Logs de acesso**: Mantidos por 30 dias
-- **Dados de formulário**: Deletados após 90 dias sem uso
 
 ## 8. Seus Direitos (LGPD)
 
