@@ -1,7 +1,6 @@
 {
   "buildCommand": "exit 0",
   "outputDirectory": ".",
-  "public": false,
   "rewrites": [
     {
       "source": "/(.*)",
